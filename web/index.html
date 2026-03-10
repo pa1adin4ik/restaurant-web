@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GourmetBistro | Premium Dining Experience</title>
+    <meta
+      name="description"
+      content="GourmetBistro is a premium restaurant offering refined flavors, elegant atmosphere, curated menus, and seamless table booking."
+    />
+    <meta name="keywords" content="premium restaurant, fine dining, table booking, gourmet menu, food gallery" />
+    <meta name="author" content="GourmetBistro" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GourmetBistro | Premium Dining Experience" />
+    <meta
+      property="og:description"
+      content="Experience culinary excellence at GourmetBistro. Discover our menu, reserve your table, and enjoy a refined atmosphere."
+    />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" />
+    <meta property="og:url" content="https://gourmetbistro.example" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GourmetBistro | Premium Dining Experience" />
+    <meta
+      name="twitter:description"
+      content="Experience culinary excellence at GourmetBistro. Discover our menu, reserve your table, and enjoy a refined atmosphere."
+    />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Manrope', 'sans-serif'],
+              display: ['Playfair Display', 'serif']
+            },
+            colors: {
+              accent: {
+                50: '#fef8ef',
+                100: '#f9ecd5',
+                200: '#efd3a8',
+                300: '#e4b978',
+                400: '#d39c4a',
+                500: '#c38733',
+                600: '#a96d2a',
+                700: '#875424',
+                800: '#6f4522',
+                900: '#5e3c21'
+              }
+            },
+            boxShadow: {
+              premium: '0 20px 60px rgba(0,0,0,0.18)',
+              soft: '0 12px 34px rgba(15,23,42,0.12)'
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-neutral-50 text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[999] focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-black">Skip to content</a>
+
+    <header class="fixed inset-x-0 top-0 z-50" id="site-header">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+        <a href="#hero" class="font-display text-xl font-bold tracking-wide text-white">Gourmet<span class="text-accent-300">Bistro</span></a>
+        <button id="mobile-toggle" class="rounded-lg border border-white/30 bg-white/10 px-3 py-2 text-white md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+          <span class="sr-only">Menu</span>
+          ☰
+        </button>
+        <ul class="hidden items-center gap-6 text-sm font-medium text-white md:flex">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reservation" class="nav-link">Reservation</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hidden items-center gap-3 md:flex">
+          <button id="theme-toggle" class="rounded-full border border-white/30 bg-white/10 p-2 text-white" aria-label="Toggle dark mode">☼</button>
+          <a href="#reservation" class="rounded-full bg-white px-5 py-2 text-xs font-semibold uppercase tracking-wide text-neutral-900 transition hover:bg-accent-200">Book now</a>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="mx-4 hidden rounded-2xl border border-white/20 bg-black/80 p-4 backdrop-blur md:hidden">
+        <ul class="space-y-3 text-sm text-white">
+          <li><a href="#about" class="mobile-link">About</a></li>
+          <li><a href="#menu" class="mobile-link">Menu</a></li>
+          <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+          <li><a href="#reservation" class="mobile-link">Reservation</a></li>
+          <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+          <li><a href="#contact" class="mobile-link">Contact</a></li>
+          <li><button id="mobile-theme-toggle" class="w-full rounded-lg border border-white/25 px-3 py-2 text-left">Toggle theme</button></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="hero" class="relative min-h-screen overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80"
+          alt="Elegant restaurant interior"
+          class="absolute inset-0 h-full w-full object-cover"
+          fetchpriority="high"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/35 via-black/45 to-black/70"></div>
+        <div class="relative mx-auto flex min-h-screen max-w-7xl items-center px-5 pb-20 pt-32 md:px-8">
+          <div class="max-w-2xl text-white reveal">
+            <p class="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-accent-200">Fine Dining</p>
+            <h1 class="font-display text-5xl leading-tight md:text-7xl">Experience Culinary Excellence</h1>
+            <p class="mt-5 max-w-xl text-base text-white/85 md:text-lg">Savor handcrafted dishes, curated wines, and an atmosphere designed for unforgettable evenings.</p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="#menu" class="rounded-full bg-white px-7 py-3 text-sm font-semibold text-neutral-900 transition hover:bg-accent-200">View Menu</a>
+              <a href="#reservation" class="rounded-full border border-white/45 bg-white/5 px-7 py-3 text-sm font-semibold text-white transition hover:bg-white/20">Book Table</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="bg-white py-20 dark:bg-neutral-900">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <div class="mx-auto max-w-3xl text-center reveal">
+            <h2 class="font-display text-4xl">Our Story</h2>
+            <p class="mt-4 text-neutral-600 dark:text-neutral-300">At GourmetBistro, we combine world-class ingredients, precision cooking, and warm hospitality to deliver an elevated dining experience.</p>
+          </div>
+          <div class="mt-12 grid gap-6 md:grid-cols-3">
+            <article class="feature-card reveal">
+              <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80" alt="Fresh ingredients" class="h-44 w-full rounded-xl object-cover" loading="lazy" />
+              <h3 class="mt-4 text-xl font-semibold">Fresh Ingredients</h3>
+              <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">Locally sourced produce and premium seasonal selections prepared daily.</p>
+            </article>
+            <article class="feature-card reveal">
+              <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=700&q=80" alt="Experienced chefs" class="h-44 w-full rounded-xl object-cover" loading="lazy" />
+              <h3 class="mt-4 text-xl font-semibold">Experienced Chefs</h3>
+              <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">Our chefs blend artistry and technique to craft beautifully balanced dishes.</p>
+            </article>
+            <article class="feature-card reveal">
+              <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=700&q=80" alt="Premium atmosphere" class="h-44 w-full rounded-xl object-cover" loading="lazy" />
+              <h3 class="mt-4 text-xl font-semibold">Premium Atmosphere</h3>
+              <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">A refined interior with ambient lighting, ideal for memorable moments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="bg-neutral-100 py-20 dark:bg-neutral-950">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <div class="mb-8 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
+            <div class="reveal">
+              <h2 class="font-display text-4xl">Our Menu</h2>
+              <p class="mt-2 text-neutral-600 dark:text-neutral-300">Curated favorites made with passion and precision.</p>
+            </div>
+            <div class="flex flex-wrap gap-2 reveal" id="filter-buttons" role="tablist" aria-label="Menu categories">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="pizza">Pizza</button>
+              <button class="filter-btn" data-filter="pasta">Pasta</button>
+              <button class="filter-btn" data-filter="desserts">Desserts</button>
+              <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+          </div>
+          <div id="menu-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
+
+      <section id="gallery" class="bg-white py-20 dark:bg-neutral-900">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <div class="reveal">
+            <h2 class="font-display text-4xl">Food Gallery</h2>
+            <p class="mt-2 text-neutral-600 dark:text-neutral-300">Click any image to view details.</p>
+          </div>
+          <div id="gallery-grid" class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6"></div>
+        </div>
+      </section>
+
+      <section id="reservation" class="bg-neutral-950 py-20 text-white">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <div class="mx-auto max-w-3xl reveal">
+            <h2 class="font-display text-4xl">Reserve Your Table</h2>
+            <p class="mt-2 text-white/75">Book your preferred time in seconds.</p>
+            <form id="reservation-form" class="mt-8 grid gap-4 rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur md:grid-cols-2 md:p-8" novalidate>
+              <label class="form-label">Date
+                <input type="date" name="date" class="form-input" required />
+              </label>
+              <label class="form-label">Time
+                <input type="time" name="time" class="form-input" required />
+              </label>
+              <label class="form-label">Guests
+                <select name="guests" class="form-input" required>
+                  <option value="">Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5+ Guests</option>
+                </select>
+              </label>
+              <label class="form-label">Full Name
+                <input type="text" name="name" class="form-input" placeholder="Your full name" required minlength="2" />
+              </label>
+              <label class="form-label">Phone
+                <input type="tel" name="phone" class="form-input" placeholder="+1 (555) 123-4567" required pattern="^[+]?[(]?[0-9]{1,4}[)]?[-\s\/.0-9]*$" />
+              </label>
+              <label class="form-label">Email
+                <input type="email" name="email" class="form-input" placeholder="name@email.com" required />
+              </label>
+              <button type="submit" class="md:col-span-2 rounded-full bg-accent-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-600">Confirm Booking</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="bg-white py-20 dark:bg-neutral-900">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <div class="reveal">
+            <h2 class="font-display text-4xl">Testimonials</h2>
+          </div>
+          <div class="relative mt-10">
+            <button id="prev-testimonial" class="slider-btn left-0" aria-label="Previous testimonials">‹</button>
+            <div id="testimonial-track" class="grid gap-5 md:grid-cols-3"></div>
+            <button id="next-testimonial" class="slider-btn right-0" aria-label="Next testimonials">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="bg-neutral-100 py-20 dark:bg-neutral-950">
+        <div class="mx-auto max-w-4xl px-5 md:px-8">
+          <div class="reveal">
+            <h2 class="font-display text-4xl">Frequently Asked Questions</h2>
+          </div>
+          <div class="mt-8 space-y-3" id="faq-list"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="bg-white py-20 dark:bg-neutral-900">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <div class="grid gap-8 lg:grid-cols-2">
+            <div class="reveal rounded-2xl border border-neutral-200 p-6 dark:border-neutral-800">
+              <h2 class="font-display text-4xl">Contact Us</h2>
+              <div class="mt-6 space-y-4 text-sm text-neutral-700 dark:text-neutral-300">
+                <p><span class="font-semibold text-neutral-900 dark:text-white">Address:</span> 123 Culinary Lane, New York, NY 10001</p>
+                <p><span class="font-semibold text-neutral-900 dark:text-white">Phone:</span> +1 (555) 234-5678</p>
+                <p><span class="font-semibold text-neutral-900 dark:text-white">Email:</span> contact@gourmetbistro.com</p>
+                <p><span class="font-semibold text-neutral-900 dark:text-white">Opening Hours:</span> Mon-Fri 10:00 AM - 10:00 PM, Sat-Sun 9:00 AM - 11:00 PM</p>
+              </div>
+            </div>
+            <div class="reveal overflow-hidden rounded-2xl border border-neutral-200 dark:border-neutral-800">
+              <iframe
+                title="Restaurant location map"
+                class="h-[360px] w-full"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-74.011%2C40.705%2C-73.99%2C40.72&layer=mapnik&marker=40.7128%2C-74.006"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-neutral-950 text-neutral-300">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-12 md:grid-cols-3 md:px-8">
+        <div>
+          <a href="#hero" class="font-display text-2xl font-bold text-white">Gourmet<span class="text-accent-300">Bistro</span></a>
+          <p class="mt-3 text-sm text-neutral-400">Crafting extraordinary dining moments.</p>
+          <div class="mt-4 flex gap-3 text-white">
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="Facebook">fb</a>
+            <a href="#" class="social-link" aria-label="Twitter">x</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Navigation</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#menu" class="footer-link">Menu</a></li>
+            <li><a href="#reservation" class="footer-link">Reservations</a></li>
+            <li><a href="#faq" class="footer-link">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="md:text-right">
+          <p class="text-sm">© <span id="year"></span> GourmetBistro. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button id="back-to-top" class="fixed bottom-5 right-5 z-40 hidden rounded-full bg-accent-500 px-4 py-3 text-sm font-semibold text-white shadow-premium transition hover:bg-accent-600" aria-label="Back to top">↑</button>
+
+    <div id="lightbox" class="fixed inset-0 z-[70] hidden items-center justify-center bg-black/80 p-4">
+      <button id="close-lightbox" class="absolute right-4 top-4 rounded-full border border-white/30 bg-white/10 px-3 py-2 text-white" aria-label="Close image">✕</button>
+      <img id="lightbox-image" src="" alt="Expanded food image" class="max-h-[90vh] max-w-[90vw] rounded-2xl object-cover" />
+    </div>
+
+    <div id="toast" class="fixed bottom-5 left-1/2 z-[80] hidden -translate-x-1/2 rounded-xl bg-neutral-900 px-5 py-3 text-sm font-medium text-white shadow-premium dark:bg-white dark:text-neutral-900"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
